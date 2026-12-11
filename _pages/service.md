@@ -102,7 +102,7 @@ Facilitates and co-leads (with Dr. Stephen Lenz) group mentoring for four TAARC 
 
 - **NCACES Emerging Leader**  
 *North Central Association of Counselor Education and Supervision (NCACES)*  
-*October 2020*  
+*October 2020 – September 2021*  
 Selected emerging leaders who held potential for leadership and participated in leadership training to connect with other leaders from the Association for Counselor Education and Supervision (ACES) and NCACES.
 
 ---
@@ -135,7 +135,7 @@ Selected as a student member to join the committee, which serves as a student vo
 
 - **Faculty Search Committee Member**  
 *Department of Counseling and Special Education (UTEP)*  
-*October 2024 – Present*  
+*October 2024 – September 2025*  
 Worked as a faculty member to search for two tenure-track faculty members for counseling programs.
 
 - **Admission Task Force Committee Member**  
