@@ -1,7 +1,7 @@
 ---  
 title: "Enhancing Counselor Education with Artificial Intelligence Chatbots: Attitudes toward Artificial Intelligence and Counseling Skill Self-Efficacy"
 collection: publications
-permalink: /publication/2026-07-16-ai-chatbots-counselor-education
+permalink: /publication/2026-07-16-paper-title-number-1
 authors: "Han, E., Hsu, P.-L., & Shin, J."
 venue: "Journal of Counseling & Development"
 year: 2026
