@@ -135,7 +135,7 @@ Professional Membership & Affiliations
 
 ### Regional & Local
 
-* **North Atlantic Region Association for Counselor Education and Supervision**
+* **North Atlantic Region Association for Counselor Education and Supervision**  
   *2026 – Present*
 
 * Texas Association for Assessment and Research in Counseling  
