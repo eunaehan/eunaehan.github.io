@@ -101,6 +101,11 @@ Grants
 Professional Recognition, Fellowships, and Awards
 =================================================
 
+* **Patricia B. Elmore Award for Outstanding Research in Measurement and Evaluation**  
+  *Association for Assessment and Research in Counseling (AARC) / Measurement and Evaluation in Counseling and Development (MECD)*  
+  **September 2025**  
+  Received the award in recognition of the methodological rigor and practical significance of the published research. [Journal Article First Author: Dr. Carrola]  
+
 * **Inaugural ACES Grant Academy Fellow**  
   *Association for Counselor Education and Supervision (ACES)*  
   **September 2024**  
