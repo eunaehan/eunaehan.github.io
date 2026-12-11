@@ -117,7 +117,12 @@ Served as a judge for the Presidential AI Challenge, evaluating K–12 student p
 - **Faculty Representation for the College of Education**  
 *Provost’s Community Engagement Council at the University of Texas at El Paso*  
 *October 2025 – August 2026*  
-Nominated and serving as the official faculty representative for the College of Education on the Provost’s Community Engagement Council. Participating in university-wide discussions focused on strengthening campus–community partnerships, supporting engaged scholarship, and advancing UTEP’s strategic initiatives in community engagement. As the College of Education’s delegate, I provide input on council decisions, communicate college priorities, and collaborate with faculty and community leaders to promote meaningful, equitable, and sustainable engagement efforts across the region.  
+Nominated and serving as the official faculty representative for the College of Education on the Provost’s Community Engagement Council. Participating in university-wide discussions focused on strengthening campus–community partnerships, supporting engaged scholarship, and advancing UTEP’s strategic initiatives in community engagement. As the College of Education’s delegate, I provide input on council decisions, communicate college priorities, and collaborate with faculty and community leaders to promote meaningful, equitable, and sustainable engagement efforts across the region.
+
+- **Faculty Research and Engagement Lunch (Brown Bag) Series**  
+*The University of Texas at El Paso*  
+*August 2023 – May 2025*   
+  Established a lunchtime forum to address departmental and college needs by fostering discussions on faculty research and ongoing projects. Organized monthly sessions open to faculty and students, featuring invited speakers on topics such as community engagement.  
 
 - **At-Large Position Member of the Council on the Status of Women**  
 *Council on the Status of Women at the University of Iowa*  
