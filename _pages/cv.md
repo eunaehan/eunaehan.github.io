@@ -72,7 +72,8 @@ Additional Certifications and Training (including Psychological Testing)
 ========================================================================
 - The Complexities of Complex Trauma
 - Basic Eye Movement Desensitization and Reprocessing (EMDR) Therapy Training 
-- EMDR Therapy Protocols for Early Intervention and Ongoing Traumatic Stress (Advanced) 
+- EMDR Therapy Protocols for Early Intervention and Ongoing Traumatic Stress (Advanced)
+- Attachment-informed EMDR: Core Concepts, Session Structure, and Clinical Decision Making  
 - Integrating EMDR into Phase Oriented Treatment of Complex Trauma  
 - Domestic Violence Counselors at Korea Women’s Hot-Line 
 - Enhanced Cognitive Behaviour Therapy (CBT-E) for Eating Disorders  
