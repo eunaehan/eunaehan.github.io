@@ -10,10 +10,15 @@
 # - Media        : Interviews, press coverage
 # - Newsletter   : ACES, APA, ACA newsletters
 # - Service      : Editorial boards, leadership roles
-# - Workshops    : Professional Workshops
-# - Appointment : New academic or professional positions
-# -------------------------------------------------------------------
+# - Workshops    : Professional workshops
+# - Appointment  : New academic or professional positions
+# - Professional Achievement : Licensure, certifications, and professional milestones
+# -------------------------------------------------------------------  
 
+- date: 2027-01-01  
+  type: "Professional Achievement"  
+  title: "Earned Counseling Specialist, First Class Certification (1급 전문상담사)"  
+  description: "Dr. Eunae Han earned the Counseling Specialist, First Class (1급 전문상담사) certification from the Korean Counseling Association, a supervisor-level professional counseling credential. This achievement recognizes her advanced clinical competence, professional experience, and commitment to the counseling profession in both South Korea and the United States."  
 
 - date: 2027-03-05  
   type: "Presentation"  
