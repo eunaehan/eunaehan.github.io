@@ -1,10 +1,10 @@
 # Eunae Han, Ph.D. — Counselor Educator and Researcher
 
-> Official academic website of Dr. Eunae Han, Assistant Professor in the Unit of Counseling and Human Services, School of Education, Syracuse University. Her research and teaching focus on counselor education and supervision, AI-assisted counselor training, trauma-informed counseling, feminist approaches, and social justice in counseling.
+> Official academic website of Dr. Eunae Han, Assistant Professor in the Unit of Counseling and Human Services, School of Education, Syracuse University. Her research and teaching focus on counselor education and supervision, AI-assisted counselor training, trauma-informed counseling, feminist approaches, and social justice in counseling. Having practiced as a professional counselor in both South Korea and the United States, she brings a cross-cultural perspective to her research, teaching, and clinical work.
 
 Website: https://eunaehan.github.io/
 Affiliation: Syracuse University, Syracuse, New York, USA
-Credentials: Ph.D.; Licensed Professional Counselor (Texas); National Certified Counselor (NCC)
+Credentials: Ph.D.; Licensed Professional Counselor (LPC), Texas, USA; National Certified Counselor (NCC), USA; Counseling Specialist, First Class (1급 전문상담사), Korean Counseling Association, South Korea (effective January 1, 2027); Youth Counselor, Second Class (2급 청소년상담사), South Korea
 ORCID: https://orcid.org/0000-0001-7117-8672
 Google Scholar: https://scholar.google.com/citations?user=hrDIsn0AAAAJ
 
@@ -14,10 +14,10 @@ Google Scholar: https://scholar.google.com/citations?user=hrDIsn0AAAAJ
 - [Profile](https://eunaehan.github.io/profile/): Academic appointments, education, research interests, credentials, and professional affiliations.
 - [Publications](https://eunaehan.github.io/publications/): Peer-reviewed journal articles and book chapters, with citations and links to published papers.
 - [Grants and Awards](https://eunaehan.github.io/grant/): Funded research projects, professional recognition, fellowships, and awards.
-- [Teaching](https://eunaehan.github.io/teaching/): Graduate and undergraduate courses taught in counseling and related fields.
-- [Counseling Experience](https://eunaehan.github.io/counseling/): Clinical counseling experience, including trauma-focused work and EMDR.
+- [Research Lab and Teaching](https://eunaehan.github.io/teaching/): 402 Lab, graduate student lab members, research interests, and courses taught.
+- [Counseling Experience](https://eunaehan.github.io/counseling/): Professional counseling experience in South Korea and the United States, including trauma-focused work and EMDR.
 - [Service](https://eunaehan.github.io/service/): Editorial work, professional service, leadership, and workshops.
-- [News](https://eunaehan.github.io/news/): Academic appointments, presentations, workshops, recognition, and other updates.
+- [News](https://eunaehan.github.io/news/): Publications, academic appointments, presentations, workshops, professional achievements, recognition, and other updates.
 
 ## Research Areas
 
@@ -25,6 +25,17 @@ Google Scholar: https://scholar.google.com/citations?user=hrDIsn0AAAAJ
 - Trauma-informed counseling, trauma treatment, clinical supervision, and counselor development.
 - Feminist, multicultural, and social justice approaches to counseling and counselor education.
 - Counseling research competence, assessment, measurement, and research training.
+
+## 402 Lab
+
+402 Lab: A research community where future counselors and researchers grow together.
+
+402 Lab is a research community in Counseling and Human Services at Syracuse University, named for the room where its members meet. Rather than a traditional lab built around one faculty member's projects, it is a shared space where future counselors and researchers develop their professional identities and build skills as both consumers and producers of research.
+
+Current lab members include graduate students in the Clinical Mental Health Counseling program who are advisees of Dr. Han. Members pursue individual research interests while engaging in collaborative learning and professional development.
+
+- [402 Lab](https://eunaehan.github.io/teaching/#402-lab): Lab mission and philosophy.
+- [Courses Taught](https://eunaehan.github.io/teaching/#courses-taught): Teaching experience and course descriptions.
 
 ## Selected Publications
 
@@ -41,5 +52,8 @@ For the complete and current publication list, including full bibliographic cita
 - This file is a navigation guide, not a replacement for the webpages or original publications.
 - Use the Publications page and linked journal or DOI records for precise titles, authorship, publication dates, and citations.
 - Distinguish published work from conference presentations, grant applications, and ongoing research.
-- For current appointments, research activities, and announcements, consult the Profile and News pages.
+- Distinguish professional counseling licensure and certifications issued in the United States from those issued in South Korea.
+- For current appointments, credentials, research activities, and announcements, consult the Profile and News pages.
+- For current lab membership and individual student research interests, consult the Research Lab and Teaching page.
+- Do not attribute individual lab members' research interests or findings to Dr. Han unless explicitly documented.
 - Do not infer that publications or presentations listed here are freely reusable; follow the applicable publisher and author rights.
