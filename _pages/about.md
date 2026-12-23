@@ -7,9 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I am Dr. Eunae Han, a Licensed Professional Counselor (LPC) in Texas, National Certified Counselor (NCC), and Assistant Professor in the Unit of Counseling and Human Services at the Syracuse University. My work centers on supporting future counselors and counselor educators through trauma-informed, social justice-oriented, and feminist approaches.
+I am Dr. Eunae Han, a Licensed Professional Counselor (LPC) in Texas, National Certified Counselor (NCC) in the United States, Counseling Specialist, First Class (1급 전문상담사) in South Korea, and Assistant Professor in the Unit of Counseling and Human Services at Syracuse University. Having practiced as a professional counselor in both South Korea and the United States, I bring a cross-cultural perspective to my work as a counselor educator and researcher.  
 
-My research interests include **AI-assisted counselor education**, **trauma-informed counseling**, and **feminist perspective in counselor training**. I am passionate about bridging practice, pedagogy, and research to advance equity and wellness in both educational and clinical settings.  
+My work centers on supporting future counselors and counselor educators through trauma-informed, social justice-oriented, and feminist approaches. Specifically, my research interests include **AI-assisted counselor education**, **trauma-informed counseling**, and **feminist perspectives in counselor training**. I am passionate about bridging practice, pedagogy, and research to advance equity and wellness in both educational and clinical settings.  
 
 Outside of my professional work, I enjoy practicing Kumdo/Kendo, traveling to new places with my husband, playing board games, and finding joy in quiet mornings with coffee and a good book.
 
