@@ -59,13 +59,17 @@ Professional Certification and Licensure
   National Board for Certified Counselors, United States  
   **2023 – Present**
 
-* **Youth Counselor (National Certificate), Second Class**  
+* **Counseling Specialist, First Class (1급 전문상담사)**
+  Korean Counseling Association, South Korea
+  **2027 – Present**
+
+* **Youth Counselor (National Certificate), Second Class (2급 청소년상담사)**  
   Ministry of Gender Equality & Family, South Korea  
   **2017 – Present**
 
-* **Counseling Specialist, Second Class**  
+* **Counseling Specialist, Second Class (2급 전문상담사)**  
   Korean Counseling Association, South Korea  
-  **2014 – Present**
+  **2014 – 2026**
 
 
 Additional Certifications and Training (including Psychological Testing)
