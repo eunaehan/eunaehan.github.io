@@ -67,9 +67,9 @@ Professional Certification and Licensure
   Ministry of Gender Equality & Family, South Korea  
   **2017 – Present**
 
-* **Counseling Specialist, Second Class (2급 전문상담사)**  
+* *Counseling Specialist, Second Class (2급 전문상담사)*  
   Korean Counseling Association, South Korea  
-  **2014 – 2026**
+  *2014 – 2026*  
 
 
 Additional Certifications and Training (including Psychological Testing)
