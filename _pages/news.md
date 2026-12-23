@@ -11,7 +11,7 @@ author_profile: true
   border-top: 1px solid #e5e5e5;
 ">
 
-{% assign news_items = site.data.news | sort: "date" | reverse %}
+{% assign news_items = site.data.news %}  
 
 {% for item in news_items %}
 
@@ -58,6 +58,8 @@ author_profile: true
       {% assign color = "#dd6b20" %}
     {% elsif t == "appointment" %}
       {% assign color = "#F76900" %}
+    {% elsif t == "professional achievement" %}
+      {% assign color = "#0F766E" %}
     {% else %}
       {% assign color = "#555" %}
     {% endif %}
